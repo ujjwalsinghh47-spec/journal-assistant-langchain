@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+pydantic
+chromadb
+langchain-chroma
+wikipedia
+youtube-transcript-api
